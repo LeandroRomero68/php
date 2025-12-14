@@ -1,0 +1,95 @@
+body{
+    background: black;
+    background-image: url(../img/fondo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+footer img{
+    width: 20%;
+}
+
+
+.list-group-item {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    padding: 10px 15px;
+}
+
+.list-group-item .fw-bold {
+    font-size: 1.1rem;
+    margin-right: 10px;
+}
+
+.list-group-item i {
+    color: #000000; 
+}
+
+.list-group-item i:hover {
+    color: #c70808;
+    transform: scale(1.1);
+}
+
+.btn-danger {
+    background-color: #c8102e;
+    border-color: #c8102e;    
+    color: white;         
+    border-radius: 5px;        
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+
+.btn-danger:hover {
+    background-color: #a80d25;
+    transform: scale(1.05);
+}
+
+
+/*----------------------------------------*/
+
+/* Estilos para la sección de Datos Personales */
+#datos-personales {
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#datos-personales h2 {
+    color: #000000;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+#datos-personales .list-group-item {
+    font-size: 1.2rem;
+    padding: 10px;
+    border: none;
+}
+
+#datos-personales .image-container {
+    text-align: center;
+    padding: 20px;
+}
+
+#datos-personales .image-container img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+pre{
+    background-color: #f0f0f0;
+}
+
+/*---------------Img de talle Admin---------------------------*/
+
+/* .card{
+    width: 10rem;
+} */
